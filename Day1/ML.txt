@@ -1,0 +1,30 @@
+AI:
+Artificial Intelligence is the broder field of creating machines
+and computer systems that can perform tasks that normally requires 
+human Intelligence.
+
+EX:playing chess like human 
+    Understanding human speech
+    Recognizing faces
+    Driving car autonomously
+
+ML:
+Machine learning is subset of AI.
+It allows computers to learn pattern from data and use those patterns to make predictions or decisions.
+
+Ex:YouTube video recomendations 
+   Gmail spam detection
+   predictions house prices
+   predicting delevery times
+
+DL: 
+deep learning is a subset of ML
+It uses artificial neural networks with multiple layers to learn
+complex pattern from large amounts of data.
+
+Ex:Faces recognization on smartphones
+   speech recognization
+    image classification
+    
+
+    
